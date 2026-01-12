@@ -1,0 +1,13 @@
+public class IfElseIfSample {
+    public static void run(){
+        System.out.println("=== IfElseIfSample ===");
+        int score = 85;
+        if( score > 90){
+            System.out.println("A");
+        }else if( score > 80){
+            System.out.println("B");
+        }else{
+            System.out.println("C");
+        }
+    }
+}
